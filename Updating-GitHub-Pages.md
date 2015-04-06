@@ -1,4 +1,4 @@
-# Updating GitHub Pages
+In order to update the documentation on GitHub Pages, do the following:
 
 1. Build the DAPS documentation:
 
