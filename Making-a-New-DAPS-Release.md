@@ -1,0 +1,27 @@
+## Preparing a Release
+
+In order to create a release, do the following:
+
+1. Start a new release branch and replace `RELEASE` with the number you would like to create:
+   ```
+$ git flow release start RELEASE
+```
+
+1. Adapt version number in `configure.ac`.
+1. Run `autogen.sh`.
+1. Adapt version number in `packaging/daps.spec`.
+1. Commit your changes
+1. Finish the release branch.
+
+
+## Creating a Release on OBS
+1. If you haven't done yet, install the package `osc` and `build` and checkout the `Documentation:Tools` repo:
+   ```
+$ osc checkout Documentation:Tools daps
+```
+
+1. Change to the OBS working copy.
+1. Run `daps-fetch-source-git` to get the latest changes from GitHub.
+1. Run `osc vc` and add your changelog.
+1. Rebuild the package, fix any errors, and commit to OBS.
+
