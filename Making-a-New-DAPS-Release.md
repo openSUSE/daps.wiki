@@ -11,7 +11,15 @@ $ git flow release start RELEASE
 1. Run `autogen.sh`.
 1. Adapt version number in `packaging/daps.spec`.
 1. Commit your changes
-1. Finish the release branch.
+1. Finish the release branch with:
+   ```
+$ git flow release finish RELEASE
+```
+   Add the following messages:
+   - the log message for the `develop` branch
+   - the message for the tag
+   - the log message for the `master` branch
+
 
 
 ## Creating a Release on OBS
