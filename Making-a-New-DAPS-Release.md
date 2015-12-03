@@ -24,6 +24,7 @@ $ git flow release finish RELEASE
 
 1. Update the [GitHub Pages](https://github.com/openSUSE/daps/wiki/Updating-GitHub-Pages)
 1. Update the ChangeLog and readme.install on [SourceForge](https://sourceforge.net/projects/daps/files/)
+1. Post an announcement at the [Forum](https://sourceforge.net/p/daps/discussion/)
 
 ## Creating a Release on OBS
 1. If you haven't done yet, install the package `osc` and `build` and checkout the `Documentation:Tools` repo:
